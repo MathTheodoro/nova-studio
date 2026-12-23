@@ -3,45 +3,62 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Nova Studio: agência de soluções digitais.">
+  <meta name="description" content="Nova Studio: sites rápidos e responsivos para pequenos negócios.">
   <title>Nova Studio | Soluções digitais</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-  <header>
-    <a href="#inicio">Nova Studio</a>
-    <nav aria-label="Navegação principal">
-      <ul>
-        <li><a href="#quem-somos">Quem Somos</a></li>
-        <li><a href="#servicos">Serviços</a></li>
-        <li><a href="#contato">Contato</a></li>
-      </ul>
-    </nav>
+  <header class="topo">
+    <div class="container topo-conteudo">
+      <a class="logo" href="#inicio">Nova Studio</a>
+      <nav aria-label="Navegação principal">
+        <ul class="menu">
+          <li><a href="#quem-somos">Quem Somos</a></li>
+          <li><a href="#servicos">Serviços</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
+      </nav>
+    </div>
   </header>
 
   <main>
-    <section id="inicio" aria-labelledby="titulo-inicio">
-      <h1 id="titulo-inicio">Nova Studio</h1>
-      <p>Soluções digitais para o seu negócio.</p>
+    <section id="inicio" class="hero" aria-labelledby="titulo-inicio">
+      <div class="container hero-conteudo">
+        <div>
+          <h1 id="titulo-inicio">Seu negócio bem apresentado em qualquer tela</h1>
+          <p>Criamos sites rápidos e fáceis de usar, do celular ao computador.</p>
+          <div class="acoes">
+            <a class="botao" href="#contato">Pedir orçamento</a>
+            <a class="botao botao-contorno" href="#servicos">Ver serviços</a>
+          </div>
+        </div>
+        <div class="telas" aria-hidden="true">
+          <div class="tela tela-desktop"><span></span><span></span><span></span></div>
+          <div class="tela tela-celular"><span></span><span></span><span></span></div>
+        </div>
+      </div>
     </section>
 
-    <section id="quem-somos" aria-labelledby="titulo-quem-somos">
+    <section id="quem-somos" class="secao container" aria-labelledby="titulo-quem-somos">
       <h2 id="titulo-quem-somos">Quem Somos</h2>
       <p>Conteúdo em construção.</p>
     </section>
 
-    <section id="servicos" aria-labelledby="titulo-servicos">
+    <section id="servicos" class="secao container" aria-labelledby="titulo-servicos">
       <h2 id="titulo-servicos">Serviços</h2>
       <p>Conteúdo em construção.</p>
     </section>
 
-    <section id="contato" aria-labelledby="titulo-contato">
+    <section id="contato" class="secao container" aria-labelledby="titulo-contato">
       <h2 id="titulo-contato">Contato</h2>
       <p>Conteúdo em construção.</p>
     </section>
   </main>
 
-  <footer>
+  <footer class="secao container">
     <p>&copy; 2026 Nova Studio. Projeto fictício para portfólio.</p>
   </footer>
 </body>

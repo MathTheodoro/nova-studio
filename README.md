@@ -4,11 +4,11 @@ Site institucional de uma agência fictícia, criado para portfólio.
 
 ## Tecnologias
 - HTML5 semântico
-- CSS3
+- CSS3 (variáveis, Flexbox e Grid)
 
 ## Etapas
 - [x] 1. Estrutura inicial
-- [ ] 2. Identidade visual e cabeçalho
+- [x] 2. Identidade visual e cabeçalho
 - [ ] 3. Quem Somos
 - [ ] 4. Serviços
 - [ ] 5. Contato e rodapé
