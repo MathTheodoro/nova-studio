@@ -90,7 +90,15 @@ section[id] { scroll-margin-top: 7rem; }
   background: var(--branco);
 }
 
+/* ===== Quem Somos ===== */
+.sobre { display: grid; gap: 2.5rem; }
+.sobre p + p { margin-top: 1rem; }
+.valores { display: grid; gap: 1.5rem; list-style: none; }
+.valores li { border-left: 6px solid var(--amarelo); padding-left: 1.25rem; }
+.valores h3 { font-family: var(--fonte-titulo); color: var(--azul); font-size: 1.35rem; }
+
 @media (min-width: 52rem) {
+  .sobre { grid-template-columns: 1fr 1fr; gap: 5rem; }
   .hero-conteudo { grid-template-columns: 1.2fr 1fr; padding-block: 5rem 6rem; }
 }
 @media (prefers-reduced-motion: reduce) {
