@@ -11,7 +11,7 @@ Site institucional de uma agência fictícia, criado para portfólio.
 - [x] 2. Identidade visual e cabeçalho
 - [x] 3. Quem Somos
 - [x] 4. Serviços
-- [ ] 5. Contato e rodapé
+- [x] 5. Contato e rodapé
 - [ ] 6. Responsividade e acessibilidade
 - [ ] 7. Performance e publicação
 

@@ -96,13 +96,35 @@
     </section>
 
     <section id="contato" class="secao container" aria-labelledby="titulo-contato">
-      <h2 id="titulo-contato">Contato</h2>
-      <p>Conteúdo em construção.</p>
+      <div class="contato">
+        <div>
+          <h2 id="titulo-contato">Contato</h2>
+          <p>Conte o que o seu negócio precisa.</p>
+          <address>
+            <p><strong>E-mail:</strong> <a href="mailto:contato@novastudio.example">contato@novastudio.example</a></p>
+            <p><strong>Atendimento:</strong> segunda a sexta, das 9h às 18h</p>
+          </address>
+        </div>
+        <!-- method="dialog" fora de um <dialog>: valida os campos, mas não envia nada -->
+        <form class="formulario" method="dialog">
+          <label for="nome">Nome</label>
+          <input id="nome" name="nome" type="text" autocomplete="name" required>
+          <label for="email">E-mail</label>
+          <input id="email" name="email" type="email" autocomplete="email" required>
+          <label for="mensagem">Mensagem</label>
+          <textarea id="mensagem" name="mensagem" rows="5" minlength="10" required></textarea>
+          <button class="botao" type="submit">Enviar mensagem</button>
+          <small>Formulário demonstrativo: a mensagem não é enviada.</small>
+        </form>
+      </div>
     </section>
   </main>
 
-  <footer class="secao container">
-    <p>&copy; 2026 Nova Studio. Projeto fictício para portfólio.</p>
+  <footer class="rodape">
+    <div class="container rodape-conteudo">
+      <p>&copy; 2026 Nova Studio. Projeto fictício para portfólio.</p>
+      <a href="#inicio">Voltar ao topo</a>
+    </div>
   </footer>
 </body>
 </html>

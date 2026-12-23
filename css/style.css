@@ -124,7 +124,34 @@ section[id] { scroll-margin-top: 7rem; }
   stroke-linejoin: round;
 }
 
+/* ===== Contato ===== */
+.contato { display: grid; gap: 2.5rem; }
+address { margin-top: 1.5rem; font-style: normal; }
+address a { color: var(--azul); overflow-wrap: anywhere; }
+.formulario { display: grid; gap: 0.5rem; }
+.formulario label { font-weight: 600; }
+.formulario input,
+.formulario textarea {
+  width: 100%;
+  margin-bottom: 0.75rem;
+  padding: 0.75rem;
+  border: 2px solid var(--tinta);
+  border-radius: 0.6rem;
+  background: var(--branco);
+  font: inherit;
+  color: inherit;
+}
+.formulario textarea { resize: vertical; }
+.formulario :focus-visible { outline: 3px solid var(--azul); outline-offset: 2px; }
+.formulario .botao { justify-self: start; font: inherit; font-weight: 600; cursor: pointer; }
+
+/* ===== Rodapé ===== */
+.rodape { background: var(--tinta); color: var(--branco); padding-block: 2rem; }
+.rodape-conteudo { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 1rem; }
+.rodape a { color: var(--amarelo); }
+
 @media (min-width: 52rem) {
+  .contato { grid-template-columns: 1fr 1fr; gap: 5rem; }
   .sobre { grid-template-columns: 1fr 1fr; gap: 5rem; }
   .hero-conteudo { grid-template-columns: 1.2fr 1fr; padding-block: 5rem 6rem; }
 }
