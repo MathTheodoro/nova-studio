@@ -97,10 +97,38 @@ section[id] { scroll-margin-top: 7rem; }
 .valores li { border-left: 6px solid var(--amarelo); padding-left: 1.25rem; }
 .valores h3 { font-family: var(--fonte-titulo); color: var(--azul); font-size: 1.35rem; }
 
+/* ===== Serviços ===== */
+.servicos { background: var(--branco); }
+.cartoes {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));
+  gap: 1.25rem;
+  margin-top: 2rem;
+  list-style: none;
+}
+.cartao {
+  padding: 1.75rem;
+  border: 2px solid var(--tinta);
+  border-radius: 1rem;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+.cartao:hover { transform: translate(-4px, -4px); box-shadow: 6px 6px 0 var(--amarelo); }
+.cartao h3 { margin-block: 1rem 0.5rem; font-family: var(--fonte-titulo); font-size: 1.3rem; line-height: 1.2; }
+.icone {
+  width: 2.5rem;
+  height: 2.5rem;
+  fill: none;
+  stroke: var(--azul);
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
 @media (min-width: 52rem) {
   .sobre { grid-template-columns: 1fr 1fr; gap: 5rem; }
   .hero-conteudo { grid-template-columns: 1.2fr 1fr; padding-block: 5rem 6rem; }
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
+  .cartao { transition: none; }
 }
